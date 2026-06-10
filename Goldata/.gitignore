@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local Config
+config.py
+
+# Database
+database/goldata.db
+*.db
+*.sqlite3
+
+# Virtual Environment
+venv/
+env/
